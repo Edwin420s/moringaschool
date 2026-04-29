@@ -3,11 +3,11 @@
 A simple yet complete HTTP web server built with Go (Golang).
 
 ## Features
-- 🚀 Root endpoint serving styled HTML page
-- 📡 JSON API endpoint with query parameters
-- ❤️ Health check endpoint
-- 📝 Request logging middleware
-- ⏰ Time-based dynamic responses
+- Root endpoint serving styled HTML page
+- JSON API endpoint with query parameters
+- Health check endpoint
+- Request logging middleware
+- Time-based dynamic responses
 
 ## Prerequisites
 - Go 1.21 or higher

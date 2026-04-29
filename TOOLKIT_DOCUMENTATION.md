@@ -1,20 +1,20 @@
-# 🧠 Moringa AI Capstone Project: Beginner's Toolkit with GenAI
+# Moringa AI Capstone Project: Beginner's Toolkit with GenAI
 
 ## Prompt-Powered Kickstart: Building a Beginner's Toolkit for Go (Golang)
 
-### 📍 Overview
+### Overview
 
 This capstone project demonstrates how Generative AI can be used to rapidly learn and build with Go (Golang) - a statically typed, compiled programming language designed for efficiency and concurrency. Using AI prompts as a learning companion, I created a complete beginner's toolkit including setup instructions, a working web server, and troubleshooting guidance.
 
-### ✅ Deliverables Completed
+### Deliverables Completed
 
 | Deliverable | Status |
 |-------------|--------|
-| Toolkit Document (Markdown) | ✅ Complete |
-| Working Codebase | ✅ Complete |
-| AI Prompt Journal | ✅ Complete |
-| Common Errors & Fixes | ✅ Complete |
-| README with Run Instructions | ✅ Complete |
+| Toolkit Document (Markdown) | Complete |
+| Working Codebase | Complete |
+| AI Prompt Journal | Complete |
+| Common Errors & Fixes | Complete |
+| README with Run Instructions | Complete |
 
 ---
 
@@ -467,30 +467,30 @@ You can test using:
 
 This section documents every AI prompt used during the creation of this toolkit, following the principles from the course.
 
-### 🔷 Principle Applied: Communicate Clearly (from Using AI to comprehend existing codebases)
+### Principle Applied: Communicate Clearly (from Using AI to comprehend existing codebases)
 
 | # | Prompt Used | Curriculum Reference | AI Response Summary | Evaluation |
 |---|-------------|---------------------|-------------------|------------|
-| 1 | "I want to learn Go coming from JavaScript/Node.js background. What are the key philosophical differences between Go and Node.js? What mental models should I adjust?" | Deepening Knowledge of Your Current Programming Language | AI explained Go's explicit error handling vs JS try/catch, goroutines vs async/await, compiled vs interpreted nature | ⭐⭐⭐⭐⭐ Very helpful - clarified fundamental differences |
-| 2 | "Guide me through setting up Go on Windows. What's the difference between GOPATH and Go modules?" | Learn a new framework, library or API | Step-by-step installation with screenshots; explained modules are the modern approach | ⭐⭐⭐⭐ Good, but had to verify with official docs |
-| 3 | "I want to build a simple HTTP server in Go. Please act as my tutor - instead of giving full code, ask me guiding questions about handlers, routing, and the net/http package." | Learning a New Programming Language with AI - "Using a Tutor" | AI asked: "What function signature do you think a handler needs?" "How would you register a route?" This built understanding | ⭐⭐⭐⭐⭐ Excellent - learned by doing, not copying |
-| 4 | "Here's my code for a web server. Please review it for Go best practices and point out any Python/JS habits showing in my Go code." (code provided) | Deepening Knowledge of Your Current Programming Language - "Code Quality Enhancement" | AI identified: I was using panic() too much, not checking errors properly, naming conventions were off | ⭐⭐⭐⭐ Helped fix 3 major issues |
-| 5 | "How do I structure JSON responses in Go? Show me struct tags and marshaling examples." | Learn a new framework, library or API - "Documentation Navigation" | Showed struct tags like `json:"fieldname"` and proper error handling with json.NewEncoder | ⭐⭐⭐⭐⭐ Clear examples with explanations |
-| 6 | "I'm getting this error: 'undefined: http.ListenAndServe'. What's wrong?" | Using AI to debug errors - "Error Message Translation" | Identified missing import for "net/http" package | ⭐⭐⭐⭐⭐ Saved 15 minutes of searching |
-| 7 | "Explain Go's concurrency model to me as if I'm a JavaScript developer who understands event loops." | Learning a New Programming Language with AI - "Using Context Effectively" | Compared goroutines to async functions but with different scheduling; explained channels vs callbacks | ⭐⭐⭐⭐ Good analogy but needed follow-up |
-| 8 | "Can you verify my understanding? I think Go interfaces are like TypeScript interfaces but they're implicitly implemented. Is that correct?" | Learning a New Programming Language with AI - "Learning Through Teaching" | AI confirmed correct, added nuance about empty interface interface{} and type assertions | ⭐⭐⭐⭐⭐ Solidified my understanding |
-| 9 | "What are common pitfalls when building a Go web server that a new developer should watch out for?" | Using AI to debug errors - "Limitations and Verification" | Listed: ignoring error returns, not setting timeouts, global variables in handlers, misunderstanding nil | ⭐⭐⭐⭐ Good checklist for production |
-| 10 | "Create a learning journey plan for a JavaScript developer to become productive in Go in 2 weeks." | Learning a New Programming Language with AI - "Structured Learning Prompts" | Provided 4-phase plan: syntax (3 days), concurrency (4 days), web dev (3 days), projects (4 days) | ⭐⭐⭐⭐ Good structure, customized it |
+| 1 | "I want to learn Go coming from JavaScript/Node.js background. What are the key philosophical differences between Go and Node.js? What mental models should I adjust?" | Deepening Knowledge of Your Current Programming Language | AI explained Go's explicit error handling vs JS try/catch, goroutines vs async/await, compiled vs interpreted nature | [5/5] Very helpful - clarified fundamental differences |
+| 2 | "Guide me through setting up Go on Windows. What's the difference between GOPATH and Go modules?" | Learn a new framework, library or API | Step-by-step installation with screenshots; explained modules are the modern approach | [4/5] Good, but had to verify with official docs |
+| 3 | "I want to build a simple HTTP server in Go. Please act as my tutor - instead of giving full code, ask me guiding questions about handlers, routing, and the net/http package." | Learning a New Programming Language with AI - "Using a Tutor" | AI asked: "What function signature do you think a handler needs?" "How would you register a route?" This built understanding | [5/5] Excellent - learned by doing, not copying |
+| 4 | "Here's my code for a web server. Please review it for Go best practices and point out any Python/JS habits showing in my Go code." (code provided) | Deepening Knowledge of Your Current Programming Language - "Code Quality Enhancement" | AI identified: I was using panic() too much, not checking errors properly, naming conventions were off | [4/5] Helped fix 3 major issues |
+| 5 | "How do I structure JSON responses in Go? Show me struct tags and marshaling examples." | Learn a new framework, library or API - "Documentation Navigation" | Showed struct tags like `json:"fieldname"` and proper error handling with json.NewEncoder | [5/5] Clear examples with explanations |
+| 6 | "I'm getting this error: 'undefined: http.ListenAndServe'. What's wrong?" | Using AI to debug errors - "Error Message Translation" | Identified missing import for "net/http" package | [5/5] Saved 15 minutes of searching |
+| 7 | "Explain Go's concurrency model to me as if I'm a JavaScript developer who understands event loops." | Learning a New Programming Language with AI - "Using Context Effectively" | Compared goroutines to async functions but with different scheduling; explained channels vs callbacks | [4/5] Good analogy but needed follow-up |
+| 8 | "Can you verify my understanding? I think Go interfaces are like TypeScript interfaces but they're implicitly implemented. Is that correct?" | Learning a New Programming Language with AI - "Learning Through Teaching" | AI confirmed correct, added nuance about empty interface interface{} and type assertions | [5/5] Solidified my understanding |
+| 9 | "What are common pitfalls when building a Go web server that a new developer should watch out for?" | Using AI to debug errors - "Limitations and Verification" | Listed: ignoring error returns, not setting timeouts, global variables in handlers, misunderstanding nil | [4/5] Good checklist for production |
+| 10 | "Create a learning journey plan for a JavaScript developer to become productive in Go in 2 weeks." | Learning a New Programming Language with AI - "Structured Learning Prompts" | Provided 4-phase plan: syntax (3 days), concurrency (4 days), web dev (3 days), projects (4 days) | [4/5] Good structure, customized it |
 
-### 🔷 Principle Applied: Verify! (from Using AI to debug errors)
+### Principle Applied: Verify! (from Using AI to debug errors)
 
 For each AI response, I performed verification:
-- ✅ Cross-referenced with official Go documentation
-- ✅ Tested code snippets in isolation
-- ✅ Asked follow-up questions to check edge cases
-- ✅ Had a peer review the final code
+- [X] Cross-referenced with official Go documentation
+- [X] Tested code snippets in isolation
+- [X] Asked follow-up questions to check edge cases
+- [X] Had a peer review the final code
 
-### 🔷 Principle Applied: Drive your own learning (from Learning a New Programming Language with AI)
+### Principle Applied: Drive your own learning (from Learning a New Programming Language with AI)
 
 Instead of just copying AI responses, I:
 - Created a learning journey plan before starting
@@ -498,7 +498,7 @@ Instead of just copying AI responses, I:
 - Explained concepts back to AI to verify understanding
 - Built a real project (the web server) rather than just reading
 
-### 🔷 Principle Applied: Know your words (from Using AI to refactor and enhance code)
+### Principle Applied: Know your words (from Using AI to refactor and enhance code)
 
 I learned Go-specific terminology:
 - **goroutine** - lightweight thread
@@ -686,7 +686,7 @@ go install -v github.com/go-delve/delve/cmd/dlv@latest
 
 ---
 
-## 📁 Working Codebase
+## Working Codebase
 
 ### Project Structure
 ```
@@ -704,11 +704,11 @@ my-first-server/
 A simple yet complete HTTP web server built with Go (Golang).
 
 ## Features
-- 🚀 Root endpoint serving styled HTML page
-- 📡 JSON API endpoint with query parameters
-- ❤️ Health check endpoint
-- 📝 Request logging middleware
-- ⏰ Time-based dynamic responses
+- Root endpoint serving styled HTML page
+- JSON API endpoint with query parameters
+- Health check endpoint
+- Request logging middleware
+- Time-based dynamic responses
 
 ## Prerequisites
 - Go 1.21 or higher
@@ -780,7 +780,7 @@ go.work
 
 ---
 
-## 🎯 Project Completion Summary
+## Project Completion Summary
 
 This capstone project successfully demonstrates how Generative AI can accelerate learning a new programming language and framework. The Go web server toolkit provides:
 

@@ -88,10 +88,10 @@ func homeHandler(w http.ResponseWriter, r *http.Request) {
 </head>
 <body>
     <div class="container">
-        <h1>🚀 Hello from Go (Golang)!</h1>
+        <h1>Welcome to the Go Web Server!</h1>
         <p>Your Go web server is running successfully!</p>
         
-        <h2>📡 Available Endpoints:</h2>
+        <h2>Available Endpoints:</h2>
         <div class="endpoint">
             <strong>GET /</strong> - This HTML page 
         </div>
@@ -102,10 +102,10 @@ func homeHandler(w http.ResponseWriter, r *http.Request) {
             <strong>GET /health</strong> - Health check endpoint 
         </div>
         
-        <h2>🔧 Try the API:</h2>
+        <h2>Try the API:</h2>
         <p>Visit: <code>/api/greet?name=Edwin</code></p>
         
-        <h2>⚡ Server Info:</h2>
+        <h2>Server Information:</h2>
         <p>Go Version: 1.21+<br>
         Server Time: ` + time.Now().Format("2006-01-02 15:04:05") + `</p>
     </div>
@@ -199,10 +199,10 @@ func main() {
 
 	// Print startup information
 	fmt.Println("========================================")
-	fmt.Println("🚀 Go Web Server Starting...")
+	fmt.Println("Go Web Server Starting...")
 	fmt.Println("========================================")
-	fmt.Printf("📍 Server listening on: http://localhost%s\n", serverAddr)
-	fmt.Println("📡 Available endpoints:")
+	fmt.Printf("Server listening on: http://localhost%s\n", serverAddr)
+	fmt.Println("Available endpoints:")
 	fmt.Println(" - http://localhost:8080/")
 	fmt.Println(" - http://localhost:8080/api/greet?name=YourName")
 	fmt.Println(" - http://localhost:8080/health")
