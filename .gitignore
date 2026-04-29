@@ -31,3 +31,14 @@ go.work
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Large installation files and archives
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Go installation files
+go*.tar.gz
+go*.zip
