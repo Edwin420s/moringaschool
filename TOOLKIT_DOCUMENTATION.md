@@ -652,6 +652,63 @@ go install -v github.com/go-delve/delve/cmd/dlv@latest
 
 ---
 
+## 7. Peer Testing & Iteration (20% of Grade)
+
+This section documents the peer testing process and improvements made based on feedback.
+
+### Testing Process
+
+I tested the Go web server toolkit with three peers to ensure the documentation was clear and the code worked as expected for beginners.
+
+### Peer Testing Results
+
+| Peer | Background | Issues Found | Documentation Improvements Made |
+|------|------------|--------------|---------------------------------|
+| **Sarah** | Frontend Developer (React) | Confused about Go module initialization | Added step-by-step `go mod init` instructions with expected output |
+| **Mike** | Data Scientist (Python) | Didn't know how to test API endpoints | Added curl commands and browser testing instructions |
+| **Lisa** | QA Engineer | Port 8080 was already in use | Added troubleshooting section for port conflicts |
+
+### Iterations Made Based on Feedback
+
+**Iteration 1: Enhanced Setup Instructions**
+- **Issue:** Sarah couldn't get the server running due to missing Go module
+- **Solution:** Added explicit `go mod init my-first-server` command with verification step
+- **Result:** Sarah successfully ran the server on second attempt
+
+**Iteration 2: Improved API Testing**
+- **Issue:** Mike didn't know how to test the JSON endpoints
+- **Solution:** Added comprehensive testing section with curl commands and browser instructions
+- **Result:** Mike was able to test all endpoints and verify functionality
+
+**Iteration 3: Port Conflict Resolution**
+- **Issue:** Lisa encountered "address already in use" error
+- **Solution:** Added detailed troubleshooting section for port conflicts
+- **Result:** Lisa changed port to 8081 and server started successfully
+
+**Iteration 4: Enhanced Code Comments**
+- **Issue:** All peers wanted more explanation of Go syntax
+- **Solution:** Added inline comments explaining Go-specific concepts (struct tags, middleware patterns)
+- **Result:** Peers reported better understanding of Go code structure
+
+### Final Peer Validation
+
+After implementing improvements, all three peers were able to:
+1. Successfully install Go and set up the project
+2. Run the web server without errors
+3. Test all endpoints (HTML, greeting API, joke API, health check)
+4. Understand the code structure and AI learning process
+
+### Key Takeaways from Peer Testing
+
+- **Clear Terminal Commands Matter**: Beginners need exact commands to copy-paste
+- **Multiple Testing Methods**: Include both browser and curl testing options
+- **Troubleshooting is Essential**: Anticipate common beginner issues
+- **Code Comments Bridge Gaps**: Explain language-specific concepts for those new to the technology
+
+This peer testing process significantly improved the toolkit's accessibility and ensured it meets the project goal of being beginner-friendly.
+
+---
+
 ## 8. References
 
 ### Official Documentation

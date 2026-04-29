@@ -99,11 +99,15 @@ func homeHandler(w http.ResponseWriter, r *http.Request) {
             <strong>GET /api/greet?name=YourName</strong> - Returns a JSON greeting 
         </div>
         <div class="endpoint">
+            <strong>GET /api/joke</strong> - Returns a random programming joke 
+        </div>
+        <div class="endpoint">
             <strong>GET /health</strong> - Health check endpoint 
         </div>
         
-        <h2>Try the API:</h2>
-        <p>Visit: <code>/api/greet?name=Edwin</code></p>
+        <h2>Try the APIs:</h2>
+        <p>Greeting: <code>/api/greet?name=Edwin</code></p>
+        <p>Joke API: <code>/api/joke</code></p>
         
         <h2>Server Information:</h2>
         <p>Go Version: 1.21+<br>
@@ -180,6 +184,53 @@ func healthHandler(w http.ResponseWriter, r *http.Request) {
 	json.NewEncoder(w).Encode(response)
 }
 
+// jokeHandler - themed software engineering joke API endpoint
+func jokeHandler(w http.ResponseWriter, r *http.Request) {
+	// Only accept GET requests
+	if r.Method != http.MethodGet {
+		w.Header().Set("Content-Type", "application/json")
+		w.WriteHeader(http.StatusMethodNotAllowed)
+		errorResponse := map[string]interface{}{
+			"message":   "Method not allowed. Use GET.",
+			"timestamp": time.Now().Format(time.RFC3339),
+			"success":   false,
+		}
+		json.NewEncoder(w).Encode(errorResponse)
+		return
+	}
+
+	// Collection of software engineering jokes
+	jokes := []string{
+		"Why do programmers prefer dark mode? Because light attracts bugs!",
+		"Why do Java developers wear glasses? Because they don't C#!",
+		"How many programmers does it take to change a light bulb? None, that's a hardware problem!",
+		"Why do programmers always mix up Christmas and Halloween? Because Oct 31 equals Dec 25!",
+		"What's the object-oriented way to become wealthy? Inheritance!",
+		"Why do programmers hate nature? It has too many bugs!",
+		"What do you call a programmer from Finland? Nerdic!",
+		"Why did the programmer quit his job? He didn't get arrays!",
+		"What's a programmer's favorite hangout? The Foo Bar!",
+		"Why do programmers prefer iOS development? Because they hate Windows!",
+	}
+
+	// Select a random joke
+	randomIndex := time.Now().UnixNano() % int64(len(jokes))
+	selectedJoke := jokes[randomIndex]
+
+	// Create response
+	response := map[string]interface{}{
+		"joke":      selectedJoke,
+		"timestamp": time.Now().Format(time.RFC3339),
+		"success":   true,
+		"category":  "software-engineering",
+		"joke_id":   randomIndex + 1,
+	}
+
+	// Set response header to JSON
+	w.Header().Set("Content-Type", "application/json")
+	json.NewEncoder(w).Encode(response)
+}
+
 // Helper function to capitalize names
 func capitalize(s string) string {
 	if len(s) == 0 {
@@ -193,6 +244,7 @@ func main() {
 	http.HandleFunc("/", RequestLoggingMiddleware(homeHandler))
 	http.HandleFunc("/api/greet", RequestLoggingMiddleware(greetHandler))
 	http.HandleFunc("/health", RequestLoggingMiddleware(healthHandler))
+	http.HandleFunc("/api/joke", RequestLoggingMiddleware(jokeHandler))
 
 	// Server configuration
 	serverAddr := ":8080"
@@ -205,6 +257,7 @@ func main() {
 	fmt.Println("Available endpoints:")
 	fmt.Println(" - http://localhost:8080/")
 	fmt.Println(" - http://localhost:8080/api/greet?name=YourName")
+	fmt.Println(" - http://localhost:8080/api/joke")
 	fmt.Println(" - http://localhost:8080/health")
 	fmt.Println("========================================")
 	fmt.Println("Press Ctrl+C to stop the server")

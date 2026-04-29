@@ -4,7 +4,8 @@ A simple yet complete HTTP web server built with Go (Golang).
 
 ## Features
 - Root endpoint serving styled HTML page
-- JSON API endpoint with query parameters
+- JSON greeting API endpoint with query parameters
+- Themed software engineering joke API endpoint
 - Health check endpoint
 - Request logging middleware
 - Time-based dynamic responses
@@ -26,14 +27,32 @@ go run main.go
 
 ## Testing the API
 ```bash
-# Root endpoint
+# Root endpoint (HTML page)
 curl http://localhost:8080/
 
-# JSON API
+# JSON greeting API
 curl http://localhost:8080/api/greet?name=Edwin
+
+# Themed joke API
+curl http://localhost:8080/api/joke
 
 # Health check
 curl http://localhost:8080/health
+```
+
+## Expected Server Output
+```
+========================================
+Go Web Server Starting...
+========================================
+Server listening on: http://localhost:8080
+Available endpoints:
+ - http://localhost:8080/
+ - http://localhost:8080/api/greet?name=YourName
+ - http://localhost:8080/api/joke
+ - http://localhost:8080/health
+========================================
+Press Ctrl+C to stop the server
 ```
 
 ## Building Executable
